@@ -1,0 +1,59 @@
+<annotations>
+  <version>1.1</version>
+  <image id="0" name="d19_008.jpg" width="480" height="300">
+    <box label="car" xtl="261.92" ytl="138.17" xbr="343.12" ybr="176.81" occluded="0" z_order="0" />
+    <box label="car" xtl="326.64" ytl="134.73" xbr="475.61" ybr="217.57" occluded="0" z_order="0" />
+    <box label="car" xtl="41.33" ytl="128.42" xbr="105.17" ybr="165.91" occluded="0" z_order="0" />
+    <box label="car" xtl="127.04" ytl="116.28" xbr="265.92" ybr="234.29" occluded="0" z_order="0" />
+    <box label="car" xtl="96.53" ytl="139.69" xbr="144.58" ybr="171.74" occluded="0" z_order="0" />
+    <box label="car" xtl="0.37" ytl="101.69" xbr="62.23" ybr="218.15" occluded="0" z_order="0" />
+  </image>
+  <image id="1" name="d19_017.jpg" width="480" height="300">
+    <box label="car" xtl="380.58" ytl="138.01" xbr="436.43" ybr="167.56" occluded="0" z_order="0" />
+    <box label="car" xtl="0.18" ytl="146.97" xbr="18.02" ybr="168.09" occluded="0" z_order="0" />
+  </image>
+  <image id="2" name="d19_019.jpg" width="480" height="300">
+    <box label="car" xtl="126.08" ytl="148.31" xbr="198.55" ybr="178.03" occluded="0" z_order="0" />
+    <box label="car" xtl="181.54" ytl="147.09" xbr="211.22" ybr="174.26" occluded="0" z_order="0" />
+  </image>
+  <image id="3" name="d19_057.jpg" width="480" height="300" />
+  <image id="4" name="d19_061.jpg" width="480" height="300" />
+  <image id="5" name="d19_063.jpg" width="480" height="300">
+    <box label="car" xtl="204.26" ytl="136.77" xbr="264.92" ybr="184.50" occluded="0" z_order="0" />
+    <box label="car" xtl="78.51" ytl="143.96" xbr="102.07" ybr="160.07" occluded="0" z_order="0" />
+  </image>
+  <image id="6" name="d19_080.jpg" width="480" height="300">
+    <box label="car" xtl="193.38" ytl="140.35" xbr="213.21" ybr="156.36" occluded="0" z_order="0" />
+  </image>
+  <image id="7" name="d19_108.jpg" width="480" height="300">
+    <box label="car" xtl="106.26" ytl="137.31" xbr="152.42" ybr="165.09" occluded="0" z_order="0" />
+    <box label="car" xtl="277.75" ytl="138.04" xbr="317.85" ybr="156.49" occluded="0" z_order="0" />
+  </image>
+  <image id="8" name="d19_202.jpg" width="480" height="300">
+    <box label="car" xtl="282.41" ytl="141.25" xbr="299.30" ybr="159.32" occluded="0" z_order="0" />
+    <box label="car" xtl="228.66" ytl="138.07" xbr="252.87" ybr="160.99" occluded="0" z_order="0" />
+  </image>
+  <image id="9" name="d19_205.jpg" width="480" height="300" />
+  <image id="10" name="d19_215.jpg" width="480" height="300">
+    <box label="car" xtl="132.21" ytl="134.29" xbr="173.71" ybr="163.11" occluded="0" z_order="0" />
+    <box label="car" xtl="224.49" ytl="137.82" xbr="244.29" ybr="155.01" occluded="0" z_order="0" />
+  </image>
+  <image id="11" name="d19_225.jpg" width="480" height="300">
+    <box label="car" xtl="226.96" ytl="137.31" xbr="254.35" ybr="158.90" occluded="0" z_order="0" />
+    <box label="car" xtl="361.26" ytl="131.16" xbr="392.67" ybr="149.35" occluded="0" z_order="0" />
+  </image>
+  <image id="12" name="d19_240.jpg" width="480" height="300">
+    <box label="car" xtl="457.43" ytl="132.16" xbr="479.95" ybr="167.61" occluded="0" z_order="0" />
+  </image>
+  <image id="13" name="d19_263.jpg" width="480" height="300">
+    <box label="car" xtl="334.96" ytl="136.77" xbr="382.94" ybr="163.53" occluded="0" z_order="0" />
+    <box label="car" xtl="296.97" ytl="138.83" xbr="322.09" ybr="159.45" occluded="0" z_order="0" />
+    <box label="car" xtl="276.03" ytl="138.37" xbr="297.41" ybr="156.96" occluded="0" z_order="0" />
+  </image>
+  <image id="14" name="d19_277.jpg" width="480" height="300">
+    <box label="car" xtl="294.54" ytl="128.41" xbr="362.71" ybr="177.44" occluded="0" z_order="0" />
+    <box label="car" xtl="120.18" ytl="142.33" xbr="160.09" ybr="167.46" occluded="0" z_order="0" />
+    <box label="car" xtl="225.76" ytl="139.46" xbr="254.50" ybr="164.64" occluded="0" z_order="0" />
+    <box label="car" xtl="268.45" ytl="145.34" xbr="293.74" ybr="161.87" occluded="0" z_order="0" />
+  </image>
+</annotations>
